@@ -1,17 +1,17 @@
-package com.example
+package com.xitssunny
 
-import com.example.commands.CommandManager
-import com.example.config.ConfigManager
-import com.example.config.categories.ExampleModConfig
-import com.example.features.ChatFeatures
+import com.xitssunny.commands.CommandManager
+import com.xitssunny.config.ConfigManager
+import com.xitssunny.config.categories.SkySunnyConfig
+import com.xitssunny.features.ChatFeatures
 import net.minecraftforge.common.MinecraftForge
 import net.minecraftforge.fml.common.Loader
 import net.minecraftforge.fml.common.Mod
 import net.minecraftforge.fml.common.event.FMLInitializationEvent
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent
 
-@Mod(modid = ExampleMod.MOD_ID, useMetadata = true)
-class ExampleMod {
+@Mod(modid = SkySunny.MOD_ID, useMetadata = true)
+class SkySunny {
 
     @Mod.EventHandler
     fun init(event: FMLInitializationEvent) {
@@ -28,13 +28,13 @@ class ExampleMod {
 
     companion object {
         lateinit var configManager: ConfigManager
-        const val MOD_ID = "examplemod"
+        const val MOD_ID = "skysunny"
 
         @JvmStatic
         val version: String
             get() = Loader.instance().indexedModList[MOD_ID]!!.version
 
-        val config: ExampleModConfig
+        val config: SkySunnyConfig
             get() = configManager.config ?: error("config is null")
     }
 }

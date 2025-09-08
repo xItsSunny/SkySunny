@@ -1,14 +1,14 @@
 [
   {
     "modid": "${modid}",
-    "name": "Example Mod",
-    "description": "A mod that is used as an example.",
+    "name": "SkySunny",
+    "description": "A Utility mod for Hypixel Skyblock",
     "version": "${version}",
     "mcversion": "${mcversion}",
-    "url": "https://github.com/romangraef/Forge1.8.9Template/",
+    "url": "https://youtube.com/@xItsSunny",
     "updateUrl": "",
     "authorList": [
-      "You"
+      "xItsSunny"
     ],
     "credits": "",
     "logoFile": "",

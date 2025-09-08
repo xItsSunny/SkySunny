@@ -1,21 +1,26 @@
-package com.example.config.categories;
+package com.xitssunny.config.categories;
 
-import com.example.ExampleMod;
+import com.xitssunny.SkySunny;
 import com.google.gson.annotations.Expose;
+import com.xitssunny.features.About;
 import io.github.moulberry.moulconfig.Config;
 import io.github.moulberry.moulconfig.annotations.Category;
 
-public class ExampleModConfig extends Config {
+public class SkySunnyConfig extends Config {
 
     @Override
     public String getTitle() {
-        return "Example Mod " + ExampleMod.getVersion() + " by §channibal2§r, config by §5Moulberry §rand §5nea89";
+        return "Sky Sunny " + SkySunny.getVersion() + " by §cxItsSunny§r, config by §5Moulberry §rand §5nea89";
     }
 
     @Override
     public void saveNow() {
-        ExampleMod.configManager.save();
+        SkySunny.configManager.save();
     }
+
+    @Expose
+    @Category(name = "About", desc = "Information about SkySunny and updates.")
+    public About about = new About();
 
     @Expose
     @Category(name = "First Category", desc = "This is the first category.")

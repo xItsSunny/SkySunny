@@ -1,6 +1,6 @@
-package com.example.commands
+package com.xitssunny.commands
 
-import com.example.errors.CommandError
+import com.xitssunny.errors.CommandError
 import net.minecraft.command.CommandBase
 import net.minecraft.command.ICommandSender
 import net.minecraft.util.BlockPos

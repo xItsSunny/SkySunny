@@ -1,7 +1,7 @@
-package com.example.config
+package com.xitssunny.config
 
-import com.example.config.categories.ExampleModConfig
-import com.example.errors.ConfigError
+import com.xitssunny.config.categories.SkySunnyConfig
+import com.xitssunny.errors.ConfigError
 import com.google.gson.GsonBuilder
 import com.google.gson.TypeAdapter
 import com.google.gson.stream.JsonReader
@@ -50,10 +50,10 @@ class ConfigManager {
 
     private var configDirectory = File("config/examplemod")
     private var configFile: File
-    var config: ExampleModConfig? = null
+    var config: SkySunnyConfig? = null
     private var lastSaveTime = 0L
 
-    private lateinit var processor: MoulConfigProcessor<ExampleModConfig>
+    private lateinit var processor: MoulConfigProcessor<SkySunnyConfig>
     private val editor by lazy { MoulConfigEditor(processor) }
 
     init {
@@ -67,7 +67,7 @@ class ConfigManager {
 
         if (config == null) {
             println("Creating a clean config.")
-            config = ExampleModConfig()
+            config = SkySunnyConfig()
         }
 
         val config = config!!
@@ -99,7 +99,7 @@ class ConfigManager {
                 builder.append(line)
                 builder.append("\n")
             }
-            config = gson.fromJson(builder.toString(), ExampleModConfig::class.java)
+            config = gson.fromJson(builder.toString(), SkySunnyConfig::class.java)
         } catch (e: Exception) {
             throw ConfigError("Could not load config", e)
         }
